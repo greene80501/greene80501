@@ -1,6 +1,6 @@
 # Hi, I'm Wyatt
 
-📍 Longmont / Denver, Colorado | ML Researcher @ MSU Denver C3 Lab | IBM University Co-op, Cognitive Tooling | Founder & CEO @ [GrayArea Labs](https://github.com/GrayArea-Labs)
+📍 Longmont / Denver, Colorado | ML Researcher @ MSU Denver C3 Lab | IBM University Co-op, Cognitive Tooling | Founder @ [Gray Area Labs](https://grayarealabs.com/)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -19,7 +19,7 @@
 
 > I build cool, useful AI software, mostly the kind I actually use myself or can convince someone else they need.
 
-[GrayArea Labs](https://www.grayarealabs.com) | [LinkedIn](https://www.linkedin.com/in/wyatt-greene/) | [Email](mailto:greene.wyatt30@gmail.com) | [Portfolio](https://wyatt-greene.com/)
+[Gray Area Labs](https://grayarealabs.com/) | [LinkedIn](https://www.linkedin.com/in/wyatt-greene/) | [Email](mailto:greene.wyatt30@gmail.com) | [Portfolio](https://wyatt-greene.com/)
 
 ## 👨‍💻 About
 
@@ -27,26 +27,26 @@ I'm a University Co-op Machine Learning Engineer on **IBM's Cognitive Tooling** 
 
 I'm double majoring in **Data Science & Machine Learning** and **Applied Mathematics** at **MSU Denver**, where I'm an **Undergraduate Research Scholar** at the **C3 Lab** studying latent-space reasoning in Hierarchical Reasoning Models (HRM) and how model architecture affects reasoning performance and energy use.
 
-I also founded **[GrayArea Labs](https://github.com/GrayArea-Labs)**, where I build open-source benchmarking suites and verification-first coding tools for quantum software.
+I also founded **[Gray Area Labs](https://grayarealabs.com/)**, a Denver-based research lab building AI systems that design, test, and discover quantum algorithms that solve problems in fewer steps or with fewer qubits.
 
 ## 💼 Experience
 
 - **IBM — University Co-op, Cognitive Tooling** *(May 2026 – Present)*  
   Building MCP platform capabilities, tool integration patterns, access scopes, and memory systems for IBM's Unified Chat / Symphony platform. Previously served as an IBM P-TECH Co-op Leader (leading a 4-person co-op team that built and demoed **Bob V2**, a CLI coding agent), High School Co-op, and Level 1 Intern.
 
-- **[GrayArea Labs](https://github.com/GrayArea-Labs) — Founder & CEO** *(Dec 2025 – Present)*  
-  Building **GrayBench** (open-source reproducible benchmarking suite for quantum code generation) and **GrayGate** (verification-first Qiskit coding agent achieving an **86.8%** pass rate on Qiskit HumanEval-Hard via simulation-in-the-loop verification).
+- **[Gray Area Labs](https://grayarealabs.com/) — Founder** *(Dec 2025 – Present)*  
+  Leading a research lab building AI systems for quantum algorithm discovery—creating **[GrayDiscovery](https://grayarealabs.com/research)** (multi-agent AI researchers that propose competing quantum algorithms, run simulations, share findings, and stress-test ideas with an independent adversarial reviewer) and **[GrayBench](https://grayarealabs.com/benchmarks)** (open-source quantum programming evaluation suite and task-by-task model benchmark).
 
 - **MSU Denver (C3 Lab) — Undergraduate Research Scholar** *(Sep 2026 – Present)*  
   Researching how to extend text-generating Hierarchical Reasoning Models (HRM) with a dedicated latent-space reasoning phase before token generation, evaluating reasoning accuracy, reliability, and energy efficiency.
 
 ## 🚀 Projects & Research
 
-- **[GrayBench](https://github.com/GrayArea-Labs/GrayBench)**  
-  Open-source suite for reproducible LLM quantum code-generation benchmarking with sandboxed Qiskit execution, real test-harness grading, SQLite run logs, and the public Qiskit HumanEval-Hard leaderboard.
+- **[GrayDiscovery](https://grayarealabs.com/research)**  
+  Multi-agent AI system at Gray Area Labs that explores mathematical questions in quantum computing—proposing shorter or lower-qubit quantum algorithms, simulating candidates, and testing failure cases with an independent reviewer.
 
-- **GrayGate**  
-  Verification-first Qiskit code-generation pipeline (plan → generate → Qiskit Aer simulation & acceptance tests → iterative repair).
+- **[GrayBench](https://github.com/GrayArea-Labs/GrayBench)**  
+  Open-source quantum programming benchmark and task explorer ([grayarealabs.com/benchmarks](https://grayarealabs.com/benchmarks)) comparing frontier AI models across 151 Qiskit HumanEval tasks under Native and Protected evaluation conditions.
 
 - **[GreyML](https://github.com/greene80501/GreyML)**  
   Lightweight machine-learning library built on a fast C core with a clean Python API supporting tensors, autograd, neural-network layers, SVMs, and KMeans.
@@ -62,8 +62,8 @@ I also founded **[GrayArea Labs](https://github.com/GrayArea-Labs)**, where I bu
 
 ## 🧠 Interests
 
-- Agentic AI systems & MCP infrastructure
+- AI for quantum algorithm discovery
 - Latent-space reasoning & Hierarchical Reasoning Models (HRM)
-- Quantum software infrastructure (Qiskit)
+- Agentic AI systems & MCP infrastructure
 - Reproducible AI evaluation & benchmarking
 - Developer tools & full-stack AI products
